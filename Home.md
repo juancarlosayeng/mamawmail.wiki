@@ -1,0 +1,3 @@
+Welcome to the mamawmail wiki!
+
+Lets do this, the old school way...
