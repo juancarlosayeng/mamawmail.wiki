@@ -116,6 +116,10 @@ This method allows rapid iterative development with early testing, fault isolati
 
 [FAQs](https://github.com/juancarlosayeng/mamawmail/wiki/Home/_edit#) – Frequently asked questions
 
+
+
+
+
 👩‍💻 For Developers
 All devs should follow the Mamaw Method:
 
@@ -136,3 +140,4 @@ core/
 ├── config/                # Settings like max hops, TTL
 🔐 Security Notice
 MAMAWMAIL is a zero-infrastructure system. Each node must verify encryption, trust score, and routing decisions independently. AI-assisted modules are modular and privacy-compliant (no centralized training data).
+
