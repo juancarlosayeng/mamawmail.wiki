@@ -1,5 +1,5 @@
-[Still Ongoing]
-Lets do this, the old school...
+[Still Ongoing, link destinations are still being created]
+Lets do this, old school...
 ***
 <html>
 <body>
